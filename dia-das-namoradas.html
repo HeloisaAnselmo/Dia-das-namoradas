@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dia das Namoradas</title>
+  <link rel="stylesheet" href="CSS/style.css"> 
+</head>
+<body>
+<div id="card-screen">
+  <div class="card">
+    <div class="hearts-row">​❤️​</div>
+    <div class="card-title">Feliz Dia das Namoradas!</div>
+    <div class="card-question" id="card-question">Oi meu bem,você sabia que hoje é o dia das namoradas?</div>
+    <div class="card-subtitle" id="card-subtitle">Mas antes de qualquer coisa, respondeuma coisinha pra mim😏<br> Você aceitar ter uma noitecheia de risadas e momentos para guardar na memória?</div>
+    <div class="buttons-row">
+      <button class="btn-sim" onclick="showFireworks()">Sim 💕</button>
+      <button class="btn-nao" tabindex="-1" aria-disabled="true" title="Essa opção não existe! 😄">Não 🚫</button>
+    </div>
+  </div>
+</div>
+
+<div id="fireworks-screen" style="display:none; min-height:100vh; position:relative; background:#0a0015; overflow:hidden;">
+  <canvas id="fw-canvas"></canvas>
+  <div style="position:relative; z-index:10; display:flex; align-items:center; justify-content:center; min-height:100vh; padding:1rem;">
+    <div class="message-box">
+      <div class="msg-icon">​🫶🏻​</div>
+      <div class="msg-title">Feliz Dia das Namoradas, be!</div>
+      <div class="msg-text">Que esse dia seja alegre e divertido e que fique na nossa memória. Te espero aqui em casa às 19:00, não atrasa! 💕</div>
+    </div>
+  </div>
+</div>
+  <script src="js/diadasnamoradas.js"></script>
+</body>
+</html>
